@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARMONÍA | Estudio de Diseño de Interiores</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f6f4f1; color:#3e3a36; line-height:1.8; }
+    header { background:#ffffff; padding:40px 8%; border-bottom:2px solid #e0ddd8; }
+    header h1 { margin:0; letter-spacing:2px; }
+    nav { margin-top:20px; }
+    nav a { margin-right:15px; text-decoration:none; color:#6b7f62; font-weight:bold; }
+    section { padding:80px 10%; }
+    .hero {
+      position: relative;
+      background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+      background-size:cover;
+      background-position:center;
+      color:white;
+      text-align:center;
+      padding:160px 10%;
+    }
+    .hero::before {
+      content:"";
+      position:absolute;
+      top:0; left:0; right:0; bottom:0;
+      background:rgba(0,0,0,0.45);
+    }
+    .hero h2, .hero p {
+      position:relative;
+      z-index:1;
+    }
+    .hero h2 { font-size:2.4em; max-width:800px; margin:auto; }
+    .hero p { max-width:700px; margin:30px auto 0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:35px; }
+    .card { background:white; padding:35px; border-radius:8px; box-shadow:0 4px 14px rgba(0,0,0,0.08); }
+    .projects img { width:100%; border-radius:6px; margin-bottom:15px; }
+    footer { background:#3e3a36; color:white; padding:35px 10%; text-align:center; }
+    h2 { text-align:center; margin-bottom:50px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ARMONÍA</h1>
+  <p>Estudio de diseño de interiores especializado en la reforma de viviendas</p>
+  <nav>
+    <a href="#estudio">El Estudio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Diseñamos hogares sostenibles que mejoran el bienestar y la calidad de vida</h2>
+  <p>
+    En ARMONÍA transformamos viviendas en espacios funcionales, luminosos y equilibrados, cuidando cada detalle del diseño interior y apostando por soluciones responsables con el entorno.
+  </p>
+</section>
+
+<section id="estudio">
+  <h2>El estudio</h2>
+  <p>
+    ARMONÍA es un estudio de diseño de interiores especializado en la reforma integral y parcial de viviendas. Nuestro trabajo se basa en la creación de espacios pensados para las personas, donde la funcionalidad, la estética y el bienestar conviven en equilibrio.
+  </p>
+  <p>
+    Creemos que el diseño interior influye directamente en la forma en la que vivimos, trabajamos y descansamos. Por ello, cada proyecto se aborda de manera personalizada, analizando las necesidades reales de cada cliente y adaptando el diseño a su estilo de vida.
+  </p>
+  <p>
+    Apostamos por una estética contemporánea y atemporal, el uso de materiales sostenibles y una distribución eficiente del espacio, con el objetivo de crear hogares duraderos y coherentes con los valores de quienes los habitan.
+  </p>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Reforma integral de viviendas</h3>
+      <p>
+        Desarrollo completo del proyecto de reforma interior, desde la conceptualización inicial hasta la ejecución final. Diseñamos la distribución del espacio, seleccionamos materiales y coordinamos todo el proceso para garantizar un resultado funcional y estéticamente equilibrado.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Reformas parciales</h3>
+      <p>
+        Intervenciones en estancias concretas como cocinas, baños o salones, adaptándolas a nuevas necesidades funcionales y estéticas. Optimizamos el espacio, la iluminación y los materiales para mejorar el uso diario de la vivienda.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Asesoramiento en interiorismo</h3>
+      <p>
+        Servicio de asesoramiento profesional en diseño de interiores, que incluye propuestas estéticas, selección de materiales, colores y mobiliario, así como acompañamiento durante el proceso de toma de decisiones.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="projects">
+  <h2>Proyectos</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6" alt="Reforma de vivienda contemporánea">
+      <p>
+        Reforma integral de vivienda donde se prioriza la entrada de luz natural, el uso de tonos neutros y materiales orgánicos para generar un ambiente cálido y equilibrado.
+      </p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="Reforma de vivienda familiar">
+      <p>
+        Proyecto de reforma de vivienda familiar enfocado en la funcionalidad de los espacios y la creación de zonas comunes confortables y luminosas.
+      </p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b" alt="Interior contemporáneo sostenible">
+      <p>
+        Diseño interior contemporáneo con materiales sostenibles y una distribución pensada para mejorar la calidad de vida y el bienestar diario.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="proceso">
+  <h2>Nuestro proceso de trabajo</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Análisis y concepto</h3>
+      <p>
+        Analizamos las necesidades del cliente, el espacio existente y los objetivos del proyecto para definir un concepto de diseño coherente y personalizado.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Diseño y desarrollo</h3>
+      <p>
+        Elaboramos propuestas de distribución, materiales, colores y soluciones técnicas, cuidando tanto la funcionalidad como la estética del espacio interior.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Ejecución y seguimiento</h3>
+      <p>
+        Coordinamos y supervisamos el proceso de reforma para asegurar que el proyecto se ejecute conforme al diseño previsto, manteniendo una comunicación constante con el cliente.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    Si estás pensando en reformar tu vivienda y buscas un estudio de diseño de interiores que combine funcionalidad, estética y sostenibilidad, estaremos encantados de acompañarte en el proceso.
+  </p>
+  <p style="text-align:center; margin-top:30px;">
+    contacto@armoniainterior.es<br>
+    Valencia, España
+  </p>
+</section>
+
+<footer>
+  © 2026 ARMONÍA · Estudio de diseño de interiores sostenible
+</footer>
+
+</body>
+</html>
